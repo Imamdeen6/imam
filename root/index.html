@@ -1,0 +1,483 @@
+1.Fix the bugs in below snippet
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    guvi
+    <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        <div>
+            <div>
+                Guvi Geek Network
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+output:
+✔ </title> tag moved to the correct position inside <head>
+✔ <body> was incorrectly inside <title> — moved it outside
+✔ Properly nested <div> tags
+✔ Added <!DOCTYPE html> for standards compliance
+✔ Added <meta charset> and <meta viewport> for modern HTML standards (optional but recommended)
+
+2.Try the below one
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    guvi
+    <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        <div>
+            <div>
+                Guvi Geek Network
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+output:
+
+<body> tag is inside <head>, which is invalid.
+
+<title> tag is not closed properly.
+
+<div> tags are not properly nested.
+
+<html> is missing a <!DOCTYPE html> declaration
+
+3.Design a contact us form with all fields as required.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .contact-form {
+            background: #fff;
+            padding: 20px 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            width: 350px;
+        }
+        .contact-form h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .contact-form label {
+            font-weight: bold;
+            margin-top: 10px;
+            display: block;
+        }
+        .contact-form input, 
+        .contact-form textarea, 
+        .contact-form button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        .contact-form button {
+            background: #007BFF;
+            color: #fff;
+            cursor: pointer;
+            margin-top: 15px;
+            border: none;
+        }
+        .contact-form button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <form class="contact-form">
+        <h2>Contact Us</h2>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required>
+
+        <label for="subject">Subject:</label>
+        <input type="text" id="subject" name="subject" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
+
+
+
+
+
+4.Use certain HTML elements to display the following in a HTML page.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programming Languages and Frameworks</title>
+</head>
+<body>
+    <h1>Programming Languages and Frameworks</h1>
+
+    <h2>Programming Languages</h2>
+    <ul>
+        <li>JavaScript
+            <ul>
+                <li>Angular</li>
+                <li>React</li>
+                <li>Vue.js</li>
+            </ul>
+        </li>
+        <li>Python
+            <ul>
+                <li>Django Framework</li>
+                <li>Flask Framework</li>
+            </ul>
+        </li>
+        <li>Java
+            <ul>
+                <li>Spring</li>
+                <li>Maven</li>
+                <li>Hibernate</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>Database</h2>
+    <ul>
+        <li>MySQL</li>
+        <li>MongoDB</li>
+        <li>Cassandra</li>
+    </ul>
+</body>
+</html>
+
+5.Create an element that helps you to open the https://google.com in separate new tab.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Google</title>
+</head>
+<body>
+    <!-- Link to open Google in a new tab -->
+    <a href="https://google.com" target="_blank">Open Google in a New Tab</a>
+</body>
+</html>
+
+6.In the form, add two radio buttons with grouping them for employee type(Salaried and own business)
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Form</title>
+</head>
+<body>
+    <h2>Employee Information Form</h2>
+    <form action="#" method="post">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+
+        <label>Employee Type:</label><br>
+        <input type="radio" id="salaried" name="employee_type" value="Salaried" required>
+        <label for="salaried">Salaried</label><br>
+
+        <input type="radio" id="business" name="employee_type" value="Own Business" required>
+        <label for="business">Own Business</label>
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
+
+9.Write HTML input tags snippet to show default values for all Form elements
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Form defaults demo</title>
+  <style>
+    label { display:block; margin-top:8px; font-weight:600; }
+    .row { margin-bottom:6px; }
+  </style>
+</head>
+<body>
+  <form>
+    <!-- Text-like inputs -->
+    <div class="row"><label for="text">Text</label>
+      <input id="text" name="text" type="text" value="Default text value">
+    </div>
+
+    <div class="row"><label for="password">Password</label>
+      <input id="password" name="password" type="password" value="secret123">
+    </div>
+
+    <div class="row"><label for="email">Email</label>
+      <input id="email" name="email" type="email" value="user@example.com">
+    </div>
+
+    <div class="row"><label for="tel">Telephone</label>
+      <input id="tel" name="tel" type="tel" value="+91-9876543210">
+    </div>
+
+    <div class="row"><label for="url">URL</label>
+      <input id="url" name="url" type="url" value="https://example.com">
+    </div>
+
+    <div class="row"><label for="search">Search</label>
+      <input id="search" name="search" type="search" value="default search">
+    </div>
+
+    <div class="row"><label for="hidden">Hidden</label>
+      <input id="hidden" name="hidden" type="hidden" value="hidden-value">
+      <small>(hidden input — value present but not visible)</small>
+    </div>
+
+    <!-- Numeric/date/time inputs -->
+    <div class="row"><label for="number">Number</label>
+      <input id="number" name="number" type="number" value="42" min="0" max="100">
+    </div>
+
+    <div class="row"><label for="range">Range</label>
+      <input id="range" name="range" type="range" min="0" max="10" value="7">
+    </div>
+
+    <div class="row"><label for="date">Date</label>
+      <input id="date" name="date" type="date" value="2025-08-21">
+    </div>
+
+    <div class="row"><label for="datetime">Datetime-local</label>
+      <input id="datetime" name="datetime" type="datetime-local" value="2025-08-21T18:30">
+    </div>
+
+    <div class="row"><label for="time">Time</label>
+      <input id="time" name="time" type="time" value="18:30">
+    </div>
+
+    <div class="row"><label for="week">Week</label>
+      <input id="week" name="week" type="week" value="2025-W34">
+    </div>
+
+    <div class="row"><label for="month">Month</label>
+      <input id="month" name="month" type="month" value="2025-08">
+    </div>
+
+    <div class="row"><label for="color">Color</label>
+      <input id="color" name="color" type="color" value="#1e90ff">
+    </div>
+
+    <!-- Checkbox / Radio -->
+    <fieldset class="row">
+      <legend>Checkboxes</legend>
+      <label><input type="checkbox" name="c1" value="A" checked> Option A (checked)</label>
+      <label><input type="checkbox" name="c2" value="B"> Option B</label>
+    </fieldset>
+
+    <fieldset class="row">
+      <legend>Radio buttons</legend>
+      <label><input type="radio" name="r" value="one" checked> One</label>
+      <label><input type="radio" name="r" value="two"> Two</label>
+    </fieldset>
+
+    <!-- Textarea -->
+    <div class="row"><label for="bio">Textarea</label>
+      <textarea id="bio" name="bio" rows="4">Default multi-line text in the textarea.</textarea>
+    </div>
+
+    <!-- Selects -->
+    <div class="row"><label for="select">Single select</label>
+      <select id="select" name="select">
+        <option value="x">Choose one...</option>
+        <option value="a" selected>Option A (selected)</option>
+        <option value="b">Option B</option>
+      </select>
+    </div>
+
+    <div class="row"><label for="multi">Multiple select</label>
+      <select id="multi" name="multi" multiple size="3">
+        <option value="1" selected>One</option>
+        <option value="2">Two</option>
+        <option value="3" selected>Three</option>
+      </select>
+    </div>
+
+    <!-- Datalist (default via input value) -->
+    <div class="row"><label for="city">Datalist</label>
+      <input id="city" name="city" list="cities" value="Bengaluru">
+      <datalist id="cities">
+        <option value="Mumbai">
+        <option value="Delhi">
+        <option value="Bengaluru">
+      </datalist>
+    </div>
+
+    <!-- File input: value cannot be prefilled for security -->
+    <div class="row"><label for="file">File (cannot set default value)</label>
+      <input id="file" name="file" type="file">
+      <small>Browsers disallow setting a default file for security reasons.</small>
+    </div>
+
+    <!-- Buttons -->
+    <div class="row">
+      <input type="submit" value="Send (default label)">
+      <input type="reset" value="Reset to defaults">
+      <button type="button">Plain button</button>
+    </div>
+
+    <!-- Output / progress / meter -->
+    <div class="row"><label for="out">Output element</label>
+      <output id="out" name="result">42</output>
+    </div>
+
+    <div class="row"><label for="prog">Progress</label>
+      <progress id="prog" value="30" max="100">30%</progress>
+    </div>
+
+    <div class="row"><label for="meter">Meter</label>
+      <meter id="meter" value="0.6" min="0" max="1">60%</meter>
+    </div>
+
+    <!-- Readonly / disabled examples -->
+    <div class="row"><label for="readonly">Readonly input</label>
+      <input id="readonly" name="readonly" type="text" value="Can't edit this" readonly>
+    </div>
+
+    <div class="row"><label for="disabled">Disabled input</label>
+      <input id="disabled" name="disabled" type="text" value="Disabled" disabled>
+    </div>
+  </form>
+</body>
+</html>
+
+10.In your, HTML page add the below line and Highlight it without using any CSS.
+"HTML & CSS is awesome"
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Highlight without CSS</title>
+</head>
+<body>
+  <h1>Example</h1>
+  <p><mark>HTML &amp; CSS is awesome</mark></p>
+</body>
+</html>
+
+11.Create an HTML page, which should contain all types of input elements.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Input Types Example</title>
+</head>
+<body>
+  <h1>All HTML Input Types</h1>
+  
+  <form>
+    <!-- Text Inputs -->
+    <label>Text: <input type="text" name="text"></label><br><br>
+    <label>Password: <input type="password" name="password"></label><br><br>
+    <label>Email: <input type="email" name="email"></label><br><br>
+    <label>Number: <input type="number" name="number"></label><br><br>
+    <label>Search: <input type="search" name="search"></label><br><br>
+    <label>Tel: <input type="tel" name="tel"></label><br><br>
+    <label>URL: <input type="url" name="url"></label><br><br>
+    
+    <!-- Date & Time -->
+    <label>Date: <input type="date" name="date"></label><br><br>
+    <label>Datetime-local: <input type="datetime-local" name="datetime"></label><br><br>
+    <label>Month: <input type="month" name="month"></label><br><br>
+    <label>Week: <input type="week" name="week"></label><br><br>
+    <label>Time: <input type="time" name="time"></label><br><br>
+    
+    <!-- File Input -->
+    <label>File: <input type="file" name="file"></label><br><br>
+    
+    <!-- Choice Inputs -->
+    <label>Radio: 
+      <input type="radio" name="choice" value="option1"> Option 1
+      <input type="radio" name="choice" value="option2"> Option 2
+    </label><br><br>
+
+    <label>Checkbox:
+      <input type="checkbox" name="check1"> Item 1
+      <input type="checkbox" name="check2"> Item 2
+    </label><br><br>
+    
+    <!-- Select Input -->
+    <label>Dropdown:
+      <select name="dropdown">
+        <option value="">--Choose--</option>
+        <option value="1">Option 1</option>
+        <option value="2">Option 2</option>
+      </select>
+    </label><br><br>
+    
+    <!-- Range & Color -->
+    <label>Range: <input type="range" name="range" min="0" max="100"></label><br><br>
+    <label>Color: <input type="color" name="color"></label><br><br>
+    
+    <!-- Hidden -->
+    <input type="hidden" name="hiddenField" value="hiddenValue">
+    
+    <!-- Button Types -->
+    <button type="button">Button</button>
+    <input type="button" value="Input Button">
+    <input type="reset" value="Reset">
+    <input type="submit" value="Submit">
+  </form>
+  
+</body>
+</html>
+
+
+
+
+
+
+
